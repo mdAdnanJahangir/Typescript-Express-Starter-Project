@@ -8,8 +8,8 @@ import helloRouter from './routers/hello.router';
 const app :Express = express();
 
 // regestering all the router and the routes to the app server object 
-app.use(helloRouter)
-// app.use(todoRouter) etc etc 
+app.use('/hello',helloRouter)
+
 
 
 
