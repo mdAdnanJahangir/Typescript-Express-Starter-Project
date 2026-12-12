@@ -19,6 +19,10 @@ app.use('api/v2', v2Router);
 
 
 
+
+// after coz afre all the req logic has been done
+app.use(genericErrorHandler);
+
 app.listen(serverConfig.PORT, () => {
     console.log(`Server is running on port ${serverConfig.PORT}`);
     
